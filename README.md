@@ -29,7 +29,7 @@ Example:
 You: hello
 Bot: Hello! I'm your Python AI chatbot. Type 'help' to see what I can do.
 You: who are you
-Bot: I'm a simple Python chatbot built by Shabd Vyas, a Junior AI Engineer.
+Bot: I'm a simple Python chatbot built by Shabd Vyas, an AI Engineer.
 ```
 
 ## Project structure
@@ -46,6 +46,6 @@ Open `main.py` and implement `get_ai_response(user_message, history)`. Set your 
 
 ## Author
 
-Shabd Vyas — Junior AI Engineer
+Shabd Vyas — AI Engineer
 - Website: https://shabdvyas.in
 - LinkedIn: https://www.linkedin.com/in/shabdvyas
