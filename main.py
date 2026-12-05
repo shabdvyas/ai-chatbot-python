@@ -39,7 +39,7 @@ def rule_based_response(user_message):
             "'what time is it', 'tell me a joke', or 'who made you'."
         )
     if "who are you" in text or "your name" in text:
-        return "I'm a simple Python chatbot built by Shabd Vyas, a Junior AI Engineer."
+        return "I'm a simple Python chatbot built by Shabd Vyas, an AI Engineer."
     if "who made you" in text or "author" in text or "creator" in text:
         return "I was built by Shabd Vyas. Visit https://shabdvyas.in to learn more."
     if "time" in text:
