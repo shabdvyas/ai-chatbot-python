@@ -49,3 +49,17 @@ Open `main.py` and implement `get_ai_response(user_message, history)`. Set your 
 Shabd Vyas — AI Engineer
 - Website: https://shabdvyas.in
 - LinkedIn: https://www.linkedin.com/in/shabdvyas
+
+
+## More example conversations
+
+```text
+You: what time is it
+Bot: It's 6:45 PM.
+You: tell me a joke
+Bot: Why do programmers prefer dark mode? Because light attracts bugs.
+You: about
+Bot: I was built by Shabd Vyas, an AI Engineer who builds AI tools and agents.
+You: quit
+Bot: Goodbye! Thanks for chatting.
+```
